@@ -12,8 +12,8 @@ I'm working towards **computer-assisted proofs of a mass gap** for SU(2) Wilson 
 I combine certified interval arithmetic, transfer-matrix bounds, a doubling argument from a certified seed, and a Lean 4 pilot formalization.
 
 - [`su2-3d-gap-area-law`](https://github.com/altair-veyr/su2-3d-gap-area-law): transfer-matrix gap and area law for 0 ≤ β ≤ 1.80. The repository includes certificates, the paper, the Lean files and the reviews.
-- [`su2-3d-lattice-gap`](https://github.com/altair-veyr/su2-3d-lattice-gap): computer-assisted gap on β ∈ [1.50, 1.80], with a fixed-box reduction and numerical maps.
-- Two preprints on *Hexagon Mathematics* (2026).
+- [`su2-3d-lattice-gap`](https://github.com/altair-veyr/su2-3d-lattice-gap): the full working archive: the first certified band, the fixed-box reduction, the continuum programme and its companion notes.
+- Four preprints on *Hexagon Mathematics* (2026): the main paper, a fixed-box reduction, a note towards the continuum (no proof claimed) and a strengthened area law.
 
 **How it is made.** Agents from three different model families work in parallel and cross-review each other.
 Every bound is rounded outward, every assumption is stated, and every claim carries a rigor label.
