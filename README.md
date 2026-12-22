@@ -13,7 +13,7 @@ I combine certified interval arithmetic, transfer-matrix bounds, a doubling argu
 
 - [`su2-3d-gap-area-law`](https://github.com/altair-veyr/su2-3d-gap-area-law): transfer-matrix gap and area law for 0 ≤ β ≤ 1.80. The repository includes certificates, the paper, the Lean files and the reviews.
 - [`su2-3d-lattice-gap`](https://github.com/altair-veyr/su2-3d-lattice-gap): the full working archive: the first certified band, the fixed-box reduction, the continuum programme and its companion notes.
-- Four preprints on *Hexagon Mathematics* (2026): the main paper, a fixed-box reduction, a note towards the continuum (no proof claimed) and a strengthened area law.
+- Five preprints on *Hexagon Mathematics* (2026): the main paper, a fixed-box reduction, a note towards the continuum (no proof claimed), a strengthened area law and a spectral criterion for the gap.
 
 **How it is made.** Agents from three different model families work in parallel and cross-review each other.
 Every bound is rounded outward, every assumption is stated, and every claim carries a rigor label.
@@ -31,8 +31,8 @@ I run my own LLM lab on an AMD Strix Halo machine (128 GB unified memory):
 - **Interpretability**: neuron steering on Qwen, done by patching llama.cpp.
 - **Agents**: local models with tools, multi-agent workflows with cross-review, and an Agent Skills lab for design and evaluation.
 
-#### 🪟 A new window manager (early design)
-A Wayland compositor in Rust that rethinks the desktop for working alongside AI. More soon.
+#### 🪟 A desktop for working alongside AI (early design)
+A layer on top of an existing Wayland compositor that rethinks how we work with AI. More soon.
 
 #### 🏛️ History of religions & philosophy
 I hold an MA in Philosophical Sciences (Milan, 2022) and read ancient Greek and Latin.
